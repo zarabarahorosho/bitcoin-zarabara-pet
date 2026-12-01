@@ -31,6 +31,12 @@
 
 Сначала выберите другого питомца. Переместите только папку `bitcoin-zarabara` из каталога `pets` в другое место. Для восстановления верните её или повторно запустите установщик. Стандартные питомцы не меняются.
 
+## Вопросы и общение
+
+[Задать вопрос](https://github.com/zarabarahorosho/bitcoin-zarabara-pet/discussions/categories/q-a) · [Показать своего Биткоина](https://github.com/zarabarahorosho/bitcoin-zarabara-pet/discussions/categories/show-and-tell) · [Сообщить об ошибке](https://github.com/zarabarahorosho/bitcoin-zarabara-pet/issues/new/choose)
+
+Можно писать по-русски или по-английски. Готовый ZIP для установки находится в [последнем выпуске](https://github.com/zarabarahorosho/bitcoin-zarabara-pet/releases/latest).
+
 ## Поддержать проект
 
 Если Биткоин вам понравился, поставьте **Star** репозиторию и расскажите о нём друзьям. Ошибки и предложения присылайте через [Issues](https://github.com/zarabarahorosho/bitcoin-zarabara-pet/issues).

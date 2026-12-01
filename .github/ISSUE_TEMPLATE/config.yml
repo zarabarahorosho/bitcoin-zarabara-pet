@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "Questions / Вопросы об установке и использовании"
+    url: https://github.com/zarabarahorosho/bitcoin-zarabara-pet/discussions/categories/q-a
+    about: "Ask in English or Russian / Можно писать по-русски или по-английски"

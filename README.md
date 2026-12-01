@@ -78,6 +78,12 @@ The official bundled `hatch-pet` v2 validator passed without errors or warnings.
 
 A full app-restart test and every runtime state/notification combination have **not** been verified. See [TESTING.md](TESTING.md). Original dog photographs and original generation files are not included. The repository contains the finished artwork and previews needed to use the pet.
 
+## Questions and community
+
+[Ask a question](https://github.com/zarabarahorosho/bitcoin-zarabara-pet/discussions/categories/q-a) · [Share your setup](https://github.com/zarabarahorosho/bitcoin-zarabara-pet/discussions/categories/show-and-tell) · [Report a bug](https://github.com/zarabarahorosho/bitcoin-zarabara-pet/issues/new/choose)
+
+English and Russian are welcome. Download the ready-to-install ZIP from [the latest release](https://github.com/zarabarahorosho/bitcoin-zarabara-pet/releases/latest).
+
 ## Make it better
 
 Found a clipping problem, a compatibility issue or a motion that feels wrong? [Open an issue](https://github.com/zarabarahorosho/bitcoin-zarabara-pet/issues) with your application version and a short description. Contributions are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
