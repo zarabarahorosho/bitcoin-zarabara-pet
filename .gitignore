@@ -1,0 +1,12 @@
+# Local work and backups do not belong in this public repository.
+*.log
+.env
+.env.*
+backups/
+qa/
+sources/
+originals/
+releases/
+*.zip
+.DS_Store
+Thumbs.db
